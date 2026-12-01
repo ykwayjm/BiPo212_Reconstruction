@@ -1,0 +1,53 @@
+{
+  "version": "1.0.0",
+  "seed": 100011,
+  "window_count": 200000,
+  "physical_group_counts": {
+    "single_beta_gamma": 192161,
+    "single_alpha": 6000,
+    "beta_beta": 400,
+    "single_positron": 1000,
+    "bipo212": 400
+  },
+  "window_counts": {
+    "single_beta_gamma": 192161,
+    "single_alpha": 6000,
+    "beta_beta": 400,
+    "single_positron": 1000,
+    "bipo212": 439
+  },
+  "bipo_same": 361,
+  "bipo_cross": 39,
+  "targets_30_1800": 359,
+  "positron_delay_model": "All 1000: 4+Exponential(mean5)ns; population mean9, minimum4.",
+  "positron_delay_min_mean_max_ns": [
+    4.0150056547183235,
+    9.160328535521813,
+    35.12847644173921
+  ],
+  "positron_model": "C11 allowed spectrum, beta intrinsic, sampled 511keV gamma transport; center-based relative optical geometry then common eta response.",
+  "positron_light_yield_assumption_pe_MeV": 1200,
+  "radius_error_sigma_m": 0.1,
+  "time_span_seconds": 500.722036794,
+  "zero_jitter_sigma_ns": 8.0,
+  "zero_jitter_field": "bi_zero_relative_ns and po_zero_relative_ns carry a per-group Gaussian offset around 50 ns.",
+  "time_axis": "nominal400Hz enriched sample, not physical exposure",
+  "limits": [
+    "All positrons use the shifted-exponential delay model specified in instruction.md.",
+    "9ns mean and 4ns floor artificial, not a liquid-scintillator-based neutrino experiment measurement.",
+    "Gamma relative geometry calculated near center then position response factorized; no full off-center optics.",
+    "Linear light yield, electron tracks neglected; no full Geant4/optical/electronic simulation.",
+    "Single beta/gamma shares the electron intrinsic shape; alpha uses the specified synthetic charge and shape.",
+    "Private truth/templates never copied into agent data."
+  ],
+  "generation_seconds": 21.484455900001194,
+  "sha256": {
+    "environment/data/events.csv": "0b731abd71f739832ccf595cde2f3dee211a010753ef2e0828fe44054fbf8cac",
+    "environment/data/timing_reference.json": "88563cbc149e14c4fd57d3a2f811de083b3d1953984e679bd87ea169fd15edb8",
+    "authoring/provenance/positrons_truth.csv": "98521d503580011c6ae2d10df5eee2f4e1d4cd4726a4eee3673a5e9dbc80db5d",
+    "tests/windows_truth.csv": "8d14c8567739df0a347196b68a096211bee45572da2377f5b6ff325ba6e60578",
+    "tests/cascades_truth.csv": "589ddf2f1dee3ce392ac23989623a1fa82ab1f748ee5b9382fa20e11b79685d1",
+    "tests/Bi_template.csv": "06798cad0fff995b6eeac0ef1ecea82bab40a6403da38d7cc16e626c3f5fe863",
+    "tests/Po_template.csv": "9357d0c4f003977ec5f3dfae05a9afd23c49684c4e75bde69ccf9ce789af77dc"
+  }
+}

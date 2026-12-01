@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+output/
+*.zip
+**/environment/data/events.csv
+**/tests/data/events.csv

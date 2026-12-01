@@ -1,0 +1,20 @@
+{
+  "human_authoring": {
+    "name": "Yang",
+    "professional_background": "High Energy Physics graduatestudent",
+    "date": "November 2026",
+    "hours": 20
+  },
+  "human_ground_truth": null,
+  "human_review": null,
+  "source_type": "created",
+  "ai_assist": {
+    "ratio": null,
+    "model_names": [],
+    "prompts": [],
+    "construction_method": null,
+    "initial_draft_records": [],
+    "human_review_and_validation_records": [],
+    "human_revision_records": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "description": "Timing conventions only, not waveform templates. Full reference responses at true radius 10 m and eta=0.12.",
+  "relative_grid_ns": {
+    "first": -99,
+    "last": 1999,
+    "step": 2
+  },
+  "definition": "mean_relative_time_ns = sum(relative_time_ns * normalized_probability); refers to the full response before any readout crop.",
+  "mean_relative_time_ns": {
+    "Bi": 20.920666654156694,
+    "Po": 41.36066578377039
+  }
+}

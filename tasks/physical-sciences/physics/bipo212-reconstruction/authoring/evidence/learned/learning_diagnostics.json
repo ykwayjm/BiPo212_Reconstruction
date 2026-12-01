@@ -1,0 +1,52 @@
+{
+  "input_windows": 200000,
+  "isolated_pulses": 125624,
+  "learning_subset": 4373,
+  "initial_cluster_counts": {
+    "Bi": 19898,
+    "Po": 176
+  },
+  "initial_slow_fraction_centers": [
+    0.14382718287919857,
+    0.2919403510132917
+  ],
+  "public_mean_relative_time_ns": {
+    "Bi": 20.920666654156694,
+    "Po": 41.36066578377039
+  },
+  "history": [
+    {
+      "round": 1,
+      "anchors": 3882,
+      "classes": {
+        "Bi": 3756,
+        "Po": 126
+      },
+      "median_fitted_eta": 0.28601153214617536
+    },
+    {
+      "round": 2,
+      "anchors": 4024,
+      "classes": {
+        "Bi": 3909,
+        "Po": 115
+      },
+      "median_fitted_eta": 0.2964917542162002
+    },
+    {
+      "round": 3,
+      "anchors": 4059,
+      "classes": {
+        "Bi": 3951,
+        "Po": 108
+      },
+      "median_fitted_eta": 0.30001860844707795
+    }
+  ],
+  "method": "Unlabelled slow-fraction clustering; empirical positive shapes; alternating isolated-pulse Poisson fits and radial medians.",
+  "limitations": [
+    "Finite-data empirical shape and pulse-selection bias.",
+    "Radius error is smoothed, not explicitly marginalized.",
+    "Finite support truncates very small remote tails."
+  ]
+}

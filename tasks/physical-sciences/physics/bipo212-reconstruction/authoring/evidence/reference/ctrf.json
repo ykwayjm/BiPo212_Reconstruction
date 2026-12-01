@@ -1,0 +1,42 @@
+{
+  "results": {
+    "tool": {
+      "name": "bipo212-verifier"
+    },
+    "summary": {
+      "tests": 4,
+      "start": 1796123569524,
+      "stop": 1796123613404,
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0
+    },
+    "tests": [
+      {
+        "name": "submission_valid",
+        "status": "passed",
+        "duration": 0
+      },
+      {
+        "name": "efficiency",
+        "duration": 0,
+        "status": "passed",
+        "message": "Actual: 0.96100279; required: >= 0.95"
+      },
+      {
+        "name": "purity",
+        "duration": 0,
+        "status": "passed",
+        "message": "Actual: 0.99137931; required: >= 0.95"
+      },
+      {
+        "name": "fit_fraction",
+        "duration": 0,
+        "status": "passed",
+        "message": "Actual: 0.94782609; required: >= 0.80"
+      }
+    ]
+  }
+}
