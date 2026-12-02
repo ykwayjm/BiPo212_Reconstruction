@@ -1,0 +1,17 @@
+[
+  {
+    "beta_event_id": "event-188759",
+    "alpha_event_id": "event-188759",
+    "fitted_separation_ns": 301.2058303574681
+  },
+  {
+    "beta_event_id": "event-114195",
+    "alpha_event_id": "event-114195",
+    "fitted_separation_ns": 42.2696083975373
+  },
+  {
+    "beta_event_id": "event-007457",
+    "alpha_event_id": "event-007458",
+    "fitted_separation_ns": 1444.8463813656322
+  }
+]

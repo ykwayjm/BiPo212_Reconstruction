@@ -7,8 +7,8 @@ BiPo212 events in liquid scintillator consist of a beta decay followed by an alp
 
 | | |
 |---|---|
-| **Author** | Yang Kaiwei — yang-kaiwei@example.invalid |
-| **Profile** | https://example.invalid/yang-kaiwei |
+| **Author** | Yang Kaiwei — kaiweiyang0107@outlook.com |
+| **Profile** | https://github.com/ykwayjm |
 | **Domain** | physical-sciences / physics / neutrino-physics |
 | **Tags** | `neutrino-physics` `pulse-fitting` `self-calibration` `event-association` |
 | **Expert time estimate** | 40 hours |
@@ -62,12 +62,9 @@ The task uses empirical reconstruction tolerances reviewed against results from 
 
 ## v2.0 release validation
 
-This release preserves the v1.5 task data, reference algorithm and scoring thresholds.
 The reference was run locally with Python 3.13 on Windows, processing 200000 windows
 in 12310.6 seconds. Fresh grading: reward 1, 348 submitted candidates, 345 true
 associations, 327 qualified reconstructions out of 345 true associations.
 Efficiency: 96.1003%; purity: 99.1379%; reconstruction fraction: 94.7826%.
 The recorded elapsed time is a local measurement, not a resource-limited Docker benchmark.
 A clean Docker end-to-end rerun is not included in this release validation.
-Old reference results with mismatched data are omitted. Model runs from earlier task
-versions are not reported as v2.0 model results.

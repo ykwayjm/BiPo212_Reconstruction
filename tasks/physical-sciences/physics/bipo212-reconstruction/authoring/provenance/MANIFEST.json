@@ -4,7 +4,7 @@
     {
       "path": "authoring/evidence/data_manifest.json",
       "size": 2600,
-      "sha256": "a5550360ddf9d36c79475cdef3d3783f72d99c722431c50e67a61d2993e8e1dc"
+      "sha256": "68c713a8c39ddfbc7e8a347273f914372d96a19910d9a2115609e1e74b5d7692"
     },
     {
       "path": "authoring/evidence/learned/learned_Bi_template.csv",
@@ -98,8 +98,8 @@
     },
     {
       "path": "authoring/tools/generate_data.py",
-      "size": 13324,
-      "sha256": "b4459c33afeae98745bc5ab05179a22d75bf3b085c005e722eb965965656ed70"
+      "size": 13565,
+      "sha256": "07f60984f943346c5b62dc701521661c1f5655031e2446f6f7f365ec70e6827b"
     },
     {
       "path": "authoring/tools/positron_physics.py",
@@ -158,8 +158,8 @@
     },
     {
       "path": "README.md",
-      "size": 8055,
-      "sha256": "b58ff3c53c799a7ebd3878b29a74c8b16c3b3b411451809f099ac4a747a02583"
+      "size": 7821,
+      "sha256": "c1166f3eeea2e62dd1820791dc9c1bf557b3b07a6d912a6efa31356509ef39ea"
     },
     {
       "path": "solution/learn_shapes.py",
@@ -173,8 +173,8 @@
     },
     {
       "path": "solution/solve.py",
-      "size": 10883,
-      "sha256": "88ac4437ebf2dd65a0fe1dd6bf7ae34ce09f4a7eb2cb80df17e1c1c39a76ab1d"
+      "size": 11122,
+      "sha256": "a3d690e5d605257b3009e15b4cf8f8a0503e738aba6aa9b3343fe31e45cc7891"
     },
     {
       "path": "solution/solve.sh",
@@ -183,8 +183,8 @@
     },
     {
       "path": "task.toml",
-      "size": 2020,
-      "sha256": "4605fcf38dcde55f8f2db7c0e1726a555d01fc55808106786642101e78d76a69"
+      "size": 1929,
+      "sha256": "89e5deb182a8ea8a14f80ca829127471f366054261a24f71e09060c35303344c"
     },
     {
       "path": "tests/Bi_template.csv",

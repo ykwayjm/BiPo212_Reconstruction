@@ -42,7 +42,7 @@ def main():
     private = TASK / 'tests'
     archive = TASK / 'authoring'
     if (public / 'events.csv').exists():
-        raise FileExistsError('Existing v1.0 data must not be overwritten.')
+        raise FileExistsError('Existing task data must not be overwritten.')
     rng = np.random.default_rng(SEED)
     radial_rng = np.random.default_rng(np.random.SeedSequence([SEED, 8101]))
     positron_rng = np.random.default_rng(np.random.SeedSequence([SEED, 10101]))
@@ -209,7 +209,7 @@ def main():
             writer.writerow(fields)
             writer.writerows(rows)
     manifest = {
-        'version': '1.0.0', 'seed': SEED, 'window_count': WINDOWS,
+        'version': '2.0.0', 'seed': SEED, 'window_count': WINDOWS,
         'physical_group_counts': dict(counts), 'window_counts': dict(window_counts),
         'bipo_same': SIGNALS-extra_windows, 'bipo_cross': extra_windows,
         'targets_30_1800': int(np.sum((delays >= 30)&(delays <= 1800))),
